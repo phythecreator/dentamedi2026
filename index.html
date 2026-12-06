@@ -53,14 +53,147 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         body { font-family: 'Plus Jakarta Sans', sans-serif; scroll-behavior: smooth; color: #1e293b; overflow-x: hidden; }
-        .hero-dentamedi {
-            background-size: cover;
-            background-position: center 40%;
-            transition: background-image 1.2s ease-in-out;
-        }
+        .hero-dentamedi { background-size: cover; background-position: center 40%; transition: background-image 1.2s ease-in-out; }
         .partner-logo { height: 3rem; max-width: 145px; object-fit: contain; filter: grayscale(100%); opacity: 0.8; transition: all 0.25s ease; }
         .partner-logo:hover { filter: grayscale(0%); opacity: 1; }
         details summary::-webkit-details-marker { display: none; }
+        
+    
+
+    
+
+    .reviews-section {
+      max-width: 1140px;
+      margin: 0 auto;
+    }
+
+    .reviews-header {
+      text-align: center;
+      margin-bottom: 36px;
+    }
+
+    .reviews-header h2 {
+      font-size: 28px;
+      font-weight: 700;
+      color: #0f172a;
+      margin-bottom: 10px;
+    }
+
+    .reviews-summary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 15px;
+      color: #475569;
+    }
+
+    .reviews-summary .score {
+      font-weight: 700;
+      color: #0f172a;
+      font-size: 16px;
+    }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .review-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 22px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .review-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      margin-bottom: 14px;
+    }
+
+    .reviewer-info {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      object-fit: cover;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      font-weight: 600;
+      color: #ffffff;
+      user-select: none;
+    }
+
+    .avatar-p {
+      background-color: #455a64;
+    }
+
+    .avatar-i {
+      background-color: #7b1fa2;
+    }
+
+    .reviewer-meta {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .reviewer-name {
+      font-size: 15px;
+      font-weight: 600;
+      color: #0f172a;
+      line-height: 1.3;
+    }
+
+    .review-date {
+      font-size: 12px;
+      color: #70757a;
+      margin-top: 2px;
+    }
+
+    .google-logo {
+      width: 22px;
+      height: 22px;
+      flex-shrink: 0;
+    }
+
+    .stars {
+      display: flex;
+      gap: 2px;
+      margin-bottom: 12px;
+    }
+
+    .star-icon {
+      width: 18px;
+      height: 18px;
+      fill: #fbbc04;
+    }
+
+    .review-text {
+      font-size: 14.5px;
+      line-height: 1.55;
+      color: #3c4043;
+      white-space: pre-line;
+    }
+  
     </style>
 </head>
 <body class="bg-white text-slate-800">
@@ -93,69 +226,182 @@
                 <a href="convencao-direta-adse-dentista-vila-real.html" class="text-sky-700 font-semibold hover:text-sky-800">ADSE Acordo Direto</a>
                 <a href="index.html#contactos" class="hover:text-sky-700">Contactos</a>
             </nav>
-            <div class="flex items-center gap-2">
-                <a href="index.html#contactos" class="bg-sky-700 hover:bg-sky-800 text-white px-4 sm:px-5 py-2.5 rounded-lg font-semibold text-xs sm:text-sm whitespace-nowrap">Marcar Consulta</a>
-            </div>
+            <a href="index.html#contactos" class="bg-sky-700 hover:bg-sky-800 text-white px-4 sm:px-5 py-2.5 rounded-lg font-semibold text-xs sm:text-sm whitespace-nowrap">Marcar Consulta</a>
         </div>
     </header>
     <main>
-        <!-- Hero com H1 otimizado para SEO Local + Foto luminosa (download.jpg) -->
+        <!-- Hero limpo (sem escudo por cima do título) -->
         <section id="heroSlider" class="hero-dentamedi min-h-[75vh] sm:min-h-[82vh] flex items-center justify-center text-white px-5 py-20 text-center" style="background-image: linear-gradient(rgba(15, 41, 66, 0.65), rgba(15, 41, 66, 0.58)), url('download.jpg');">
             <div class="max-w-4xl mx-auto space-y-5">
-                <a href="convencao-direta-adse-dentista-vila-real.html" class="inline-flex items-center gap-2 bg-slate-900/70 text-white border border-white/25 text-xs sm:text-sm font-semibold px-5 py-2 rounded-full">
-                    <i class="fa-solid fa-shield-halved text-sky-300"></i> Acordo Direto ADSE • Há 29 anos consigo
-                </a>
                 <h1 class="text-3xl sm:text-5xl md:text-6xl font-extrabold tracking-tight leading-tight">Clínica Dentária em Vila Real e Sabrosa</h1>
-                <p class="text-base sm:text-xl text-slate-100 max-w-2xl mx-auto leading-relaxed">O seu sorriso em boas mãos, com a confiança de quem cuida de si. Implantes dentários, alinhadores invisíveis, higiene oral e urgências.</p>
+                <p class="text-base sm:text-xl text-slate-100 max-w-2xl mx-auto leading-relaxed">Há 29 anos a cuidar da saúde oral da sua família. Acordo Direto ADSE, implantes dentários, alinhadores invisíveis e higiene oral.</p>
                 <div class="pt-3 flex flex-wrap justify-center gap-3">
-                    <a href="#contactos" class="bg-sky-700 hover:bg-sky-800 text-white px-8 py-3.5 rounded-lg font-bold text-sm sm:text-base">Marcar Consulta Agora</a>
-                    <a href="convencao-direta-adse-dentista-vila-real.html" class="bg-white/95 hover:bg-white text-slate-900 px-6 py-3.5 rounded-lg font-bold text-sm sm:text-base">Ver Acordo Direto ADSE</a>
+                    <a href="#contactos" class="bg-sky-700 hover:bg-sky-800 text-white px-8 py-3.5 rounded-lg font-bold text-sm sm:text-base">Marcar Consulta</a>
+                    <a href="convencao-direta-adse-dentista-vila-real.html" class="bg-white/95 hover:bg-white text-slate-900 px-6 py-3.5 rounded-lg font-bold text-sm sm:text-base">Acordo Direto ADSE</a>
                 </div>
             </div>
         </section>
 
-        <!-- Selo de Confiança / Avaliações Google 5.0 -->
-        <section class="py-10 bg-slate-50 border-b border-slate-200 px-5">
-            <div class="max-w-6xl mx-auto">
-                <div class="text-center mb-6">
-                    <div class="text-amber-500 text-base flex justify-center gap-1 mb-1"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
-                    <p class="font-bold text-slate-900 text-sm sm:text-base">5,0 ★ no Google Maps — 20 avaliações reais de pacientes</p>
-                </div>
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
-                    <div class="bg-white p-5 rounded-xl border border-slate-200"><p class="text-slate-600 italic">"Atendimento impecável, equipa muito atenciosa e profissional. Recomendo a 100% em Vila Real."</p><p class="font-bold text-slate-900 mt-3 text-xs">Paciente Google Maps ★★★★★</p></div>
-                    <div class="bg-white p-5 rounded-xl border border-slate-200"><p class="text-slate-600 italic">"Excelente acompanhamento na colocação de implantes e facilidade total com o Acordo Direto da ADSE."</p><p class="font-bold text-slate-900 mt-3 text-xs">Paciente Google Maps ★★★★★</p></div>
-                    <div class="bg-white p-5 rounded-xl border border-slate-200"><p class="text-slate-600 italic">"Clínica de confiança há muitos anos. Explicam tudo com clareza e sem pressas."</p><p class="font-bold text-slate-900 mt-3 text-xs">Paciente Google Maps ★★★★★</p></div>
-                </div>
-            </div>
-        </section>
+        <!-- Avaliações Reais Google (do ficheiro avaliacoes-google-v3.html adaptado ao estilo da clínica) -->
+        <div class="py-16 px-5 bg-slate-50 border-b border-slate-200">
+            <section class="reviews-section">
+    <div class="reviews-header">
+      <h2>O que dizem os nossos pacientes</h2>
+      <div class="reviews-summary">
+        <span class="score">5,0</span>
+        <div class="stars" style="margin-bottom: 0;" aria-label="5 de 5 estrelas">
+          <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        </div>
+        <span>Críticas no Google</span>
+      </div>
+    </div>
 
-        <!-- Especialidades com Links para Páginas Dedicadas -->
+    <div class="reviews-grid">
+
+      <!-- Avaliação 1: Manuela Almeida -->
+      <article class="review-card">
+        <div class="card-top">
+          <div class="reviewer-info">
+            <img class="avatar" src="data:image/png;base64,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" alt="Foto de Manuela Almeida">
+            <div class="reviewer-meta">
+              <span class="reviewer-name">Manuela Almeida</span>
+              <span class="review-date">há 7 meses</span>
+            </div>
+          </div>
+          <svg class="google-logo" viewBox="0 0 48 48" aria-label="Google">
+            <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+            <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+            <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
+            <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+          </svg>
+        </div>
+        <div class="stars" aria-label="5 de 5 estrelas">
+          <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        </div>
+        <p class="review-text">Colabora Ana sempre disponível para ajudar. Com uma simpatia extrema . Faz-nos sentir em casa.</p>
+      </article>
+
+      <!-- Avaliação 2: Paula Cardoso -->
+      <article class="review-card">
+        <div class="card-top">
+          <div class="reviewer-info">
+            <div class="avatar avatar-p" aria-hidden="true">P</div>
+            <div class="reviewer-meta">
+              <span class="reviewer-name">Paula Cardoso</span>
+              <span class="review-date">há um ano</span>
+            </div>
+          </div>
+          <svg class="google-logo" viewBox="0 0 48 48" aria-label="Google">
+            <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+            <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+            <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
+            <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+          </svg>
+        </div>
+        <div class="stars" aria-label="5 de 5 estrelas">
+          <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        </div>
+        <p class="review-text">Excelentes profissionais. Gostei muito!</p>
+      </article>
+
+      <!-- Avaliação 3: Inês Pereira -->
+      <article class="review-card">
+        <div class="card-top">
+          <div class="reviewer-info">
+            <div class="avatar avatar-i" aria-hidden="true">I</div>
+            <div class="reviewer-meta">
+              <span class="reviewer-name">Inês Pereira</span>
+              <span class="review-date">há 3 anos</span>
+            </div>
+          </div>
+          <svg class="google-logo" viewBox="0 0 48 48" aria-label="Google">
+            <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+            <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+            <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
+            <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+          </svg>
+        </div>
+        <div class="stars" aria-label="5 de 5 estrelas">
+          <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        </div>
+        <p class="review-text">Excelente atendimento e profissionalismo. Recomendo vivamente.</p>
+      </article>
+
+      <!-- Avaliação 4: Tomás Soares Duarte -->
+      <article class="review-card">
+        <div class="card-top">
+          <div class="reviewer-info">
+            <img class="avatar" src="data:image/png;base64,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" alt="Foto de Tomás Soares Duarte">
+            <div class="reviewer-meta">
+              <span class="reviewer-name">Tomás Soares Duarte</span>
+              <span class="review-date">há um ano</span>
+            </div>
+          </div>
+          <svg class="google-logo" viewBox="0 0 48 48" aria-label="Google">
+            <path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/>
+            <path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/>
+            <path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24c0 3.88.92 7.54 2.56 10.78l7.97-6.19z"/>
+            <path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/>
+          </svg>
+        </div>
+        <div class="stars" aria-label="5 de 5 estrelas">
+          <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+          <svg class="star-icon" viewBox="0 0 24 24"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+        </div>
+        <p class="review-text">Tudo 5*
+Muito profissionais e ótimo atendimento</p>
+      </article>
+
+    </div>
+  </section>
+        </div>
+
+        <!-- Especialidades -->
         <section id="servicos" class="py-16 px-5 bg-white">
             <div class="max-w-6xl mx-auto">
                 <div class="text-center mb-10">
-                    <span class="text-sky-700 text-xs font-bold uppercase tracking-wider">Especialidades Clínicas</span>
+                    <span class="text-sky-700 text-xs font-bold uppercase tracking-wider">Especialidades</span>
                     <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 mt-1">Tratamentos de Medicina Dentária</h2>
                 </div>
                 <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
                     <a href="convencao-direta-adse-dentista-vila-real.html" class="p-6 rounded-2xl border border-slate-200 hover:border-sky-600 bg-slate-50 transition-colors">
                         <h3 class="font-bold text-slate-900 text-base mb-1.5">ADSE — Acordo Direto</h3>
-                        <p class="text-sm text-slate-600">Tabela oficial ADSE aplicada diretamente na clínica em Vila Real e Sabrosa, sem pedidos de reembolso.</p>
+                        <p class="text-sm text-slate-600">Tabela oficial ADSE aplicada na clínica em Vila Real e Sabrosa, sem pedidos de reembolso.</p>
                     </a>
                     <a href="implantes-dentarios-vila-real.html" class="p-6 rounded-2xl border border-slate-200 hover:border-sky-600 bg-slate-50 transition-colors">
                         <h3 class="font-bold text-slate-900 text-base mb-1.5">Implantes Dentários</h3>
-                        <p class="text-sm text-slate-600">Substituição fixa e duradoura de dentes em falta com planeamento rigoroso.</p>
+                        <p class="text-sm text-slate-600">Substituição fixa de dentes em falta com acompanhamento presencial.</p>
                     </a>
                     <a href="all-on-4-dentes-fixos-vila-real.html" class="p-6 rounded-2xl border border-slate-200 hover:border-sky-600 bg-slate-50 transition-colors">
                         <h3 class="font-bold text-slate-900 text-base mb-1.5">All-on-4 / Dentes Fixos</h3>
-                        <p class="text-sm text-slate-600">Reabilitação oral total fixa sobre implantes para recuperar a mastigação e o conforto.</p>
+                        <p class="text-sm text-slate-600">Reabilitação oral total fixa sobre implantes para recuperar o conforto ao mastigar.</p>
                     </a>
                     <a href="alinhadores-invisiveis-ortodontia-vila-real.html" class="p-6 rounded-2xl border border-slate-200 hover:border-sky-600 bg-slate-50 transition-colors">
                         <h3 class="font-bold text-slate-900 text-base mb-1.5">Alinhadores Invisíveis e Ortodontia</h3>
-                        <p class="text-sm text-slate-600">Alinhe os dentes de forma discreta e faça o nosso teste rápido online.</p>
+                        <p class="text-sm text-slate-600">Alinhe os dentes de forma discreta e responda ao nosso questionário rápido.</p>
                     </a>
                     <a href="branqueamento-estetica-dentaria.html" class="p-6 rounded-2xl border border-slate-200 hover:border-sky-600 bg-slate-50 transition-colors">
                         <h3 class="font-bold text-slate-900 text-base mb-1.5">Branqueamento e Estética</h3>
-                        <p class="text-sm text-slate-600">Branqueamento dentário clínico e facetas com acompanhamento médico seguro.</p>
+                        <p class="text-sm text-slate-600">Branqueamento dentário clínico e estética oral acompanhados por médico dentista.</p>
                     </a>
                     <a href="higiene-oral-destartarizacao.html" class="p-6 rounded-2xl border border-slate-200 hover:border-sky-600 bg-slate-50 transition-colors">
                         <h3 class="font-bold text-slate-900 text-base mb-1.5">Higiene Oral e Urgências</h3>
@@ -165,7 +411,7 @@
             </div>
         </section>
 
-        <!-- Localizações com Botão GPS Direto -->
+        <!-- Localizações -->
         <section class="py-16 px-5 bg-slate-50 border-y border-slate-200">
             <div class="max-w-6xl mx-auto">
                 <div class="text-center mb-10">
@@ -178,7 +424,7 @@
                         <p class="text-sm text-slate-600"><strong>Morada:</strong> Av. da Noruega, 314, 5000-508 Vila Real (junto ao Terminal Rodoviário — 1.º andar)</p>
                         <p class="text-sm text-slate-600"><strong>Telefone:</strong> <a href="tel:+351259348915" class="text-sky-700 font-semibold">259 348 915</a> | Seg–Sex: 09h00–18h00</p>
                         <div class="pt-2 flex flex-wrap gap-2.5">
-                            <a href="https://maps.google.com/?q=Clinica+Dentamedi+Av.+da+Noruega+314+Vila+Real" target="_blank" rel="noopener noreferrer" class="bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold px-4 py-2.5 rounded-lg inline-flex items-center gap-2"><i class="fa-solid fa-location-dot"></i> Abrir GPS / Google Maps</a>
+                            <a href="https://maps.google.com/?q=Clinica+Dentamedi+Av.+da+Noruega+314+Vila+Real" target="_blank" rel="noopener noreferrer" class="bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold px-4 py-2.5 rounded-lg inline-flex items-center gap-2"><i class="fa-solid fa-location-dot"></i> Abrir Google Maps</a>
                             <a href="clinica-dentaria-vila-real.html" class="border border-slate-300 hover:bg-slate-50 text-slate-800 text-xs font-semibold px-4 py-2.5 rounded-lg">Ver Página de Vila Real</a>
                         </div>
                     </div>
@@ -187,7 +433,7 @@
                         <p class="text-sm text-slate-600"><strong>Morada:</strong> Rua Trás da Câmara, nº 1, 1.º andar, Sala M, 5060-328 Sabrosa</p>
                         <p class="text-sm text-slate-600"><strong>Telefone:</strong> <a href="tel:+351259939702" class="text-sky-700 font-semibold">259 939 702</a> | Seg–Sex: 09h00–18h00</p>
                         <div class="pt-2 flex flex-wrap gap-2.5">
-                            <a href="https://maps.google.com/?q=Clinica+Dentamedi+Rua+Tras+da+Camara+1+Sabrosa" target="_blank" rel="noopener noreferrer" class="bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold px-4 py-2.5 rounded-lg inline-flex items-center gap-2"><i class="fa-solid fa-location-dot"></i> Abrir GPS / Google Maps</a>
+                            <a href="https://maps.google.com/?q=Clinica+Dentamedi+Rua+Tras+da+Camara+1+Sabrosa" target="_blank" rel="noopener noreferrer" class="bg-slate-900 hover:bg-slate-800 text-white text-xs font-semibold px-4 py-2.5 rounded-lg inline-flex items-center gap-2"><i class="fa-solid fa-location-dot"></i> Abrir Google Maps</a>
                             <a href="clinica-dentaria-sabrosa.html" class="border border-slate-300 hover:bg-slate-50 text-slate-800 text-xs font-semibold px-4 py-2.5 rounded-lg">Ver Página de Sabrosa</a>
                         </div>
                     </div>
@@ -195,7 +441,7 @@
             </div>
         </section>
 
-        <!-- Acordos e Seguros (ADSE Acordo Direto) -->
+        <!-- Acordos e Seguros -->
         <section id="acordos" class="py-14 bg-white border-b border-slate-200 px-5 text-center">
             <div class="max-w-6xl mx-auto">
                 <span class="text-slate-500 text-xs font-bold uppercase tracking-wider block mb-6">Acordos e Seguros de Saúde Aceites</span>
@@ -221,7 +467,7 @@
         <section id="contactos" class="py-16 px-5 bg-slate-50">
             <div class="max-w-2xl mx-auto bg-white p-6 sm:p-8 rounded-2xl border border-slate-200">
                 <h2 class="text-2xl font-extrabold text-slate-900 mb-2">Agendar Consulta</h2>
-                <p class="text-sm text-slate-600 mb-6">Preencha os seus dados e a nossa receção entrará em contacto para confirmar a melhor hora.</p>
+                <p class="text-sm text-slate-600 mb-6">Preencha os seus dados e a nossa receção entrará em contacto para confirmar a marcação.</p>
                 <form action="https://formspree.io/f/xvggleld" method="POST" class="space-y-4">
                     <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
                     <input type="text" name="name" required placeholder="Nome completo" class="w-full p-3 border border-slate-300 rounded-lg text-sm">
@@ -235,7 +481,7 @@
                     <textarea id="formMessage" name="message" rows="3" placeholder="Motivo da consulta (ex.: ADSE, implantes, higiene oral, urgência)..." class="w-full p-3 border border-slate-300 rounded-lg text-sm"></textarea>
                     <label class="flex items-start gap-2 text-xs text-slate-600">
                         <input type="checkbox" required class="mt-0.5">
-                        <span>Autorizo o tratamento dos meus dados exclusivamente para agendamento de consulta, nos termos do RGPD.</span>
+                        <span>Li e aceito a <button type="button" onclick="openTerms()" class="text-sky-700 underline font-semibold">Política de Privacidade e Aviso Legal</button>, autorizando o contacto para agendamento.</span>
                     </label>
                     <button type="submit" class="w-full bg-sky-700 hover:bg-sky-800 text-white font-bold py-3.5 rounded-lg text-sm">Enviar Pedido de Marcação</button>
                 </form>
@@ -276,7 +522,8 @@
                     <li>Vila Real: <a href="tel:+351259348915" class="text-white hover:underline">259 348 915</a></li>
                     <li>Sabrosa: <a href="tel:+351259939702" class="text-white hover:underline">259 939 702</a></li>
                     <li>WhatsApp: <a href="https://wa.me/351928092760" target="_blank" rel="noopener noreferrer" class="text-white hover:underline">+351 928 092 760</a></li>
-                    <li class="pt-2"><a href="https://www.livroreclamacoes.pt/Inicio/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">Livro de Reclamações Eletrónico</a></li>
+                    <li class="pt-2"><button type="button" onclick="openTerms()" class="text-sky-400 hover:underline text-left">Política de Privacidade e Aviso Legal</button></li>
+                    <li><a href="https://www.livroreclamacoes.pt/Inicio/" target="_blank" rel="noopener noreferrer" class="text-sky-400 hover:underline">Livro de Reclamações Eletrónico</a></li>
                 </ul>
                 <div class="flex items-center gap-4 mt-4 text-base text-slate-400">
                     <a href="https://www.facebook.com/dentamedi" target="_blank" rel="noopener noreferrer" aria-label="Facebook Dentamedi" class="hover:text-white"><i class="fa-brands fa-facebook"></i></a>
@@ -284,21 +531,47 @@
                 </div>
             </div>
         </div>
-        <div class="max-w-6xl mx-auto pt-6 flex flex-col sm:flex-row justify-between items-center gap-3 text-slate-400">
-            <p>© 2026 Dentamedi — Clínica Dentária. Todos os direitos reservados.</p>
+        <div class="max-w-6xl mx-auto pt-5 flex flex-col sm:flex-row justify-between items-center gap-3 text-slate-400">
+            <p>© 2026 Dentamedi — Clínica Dentária. Algumas imagens têm caráter meramente ilustrativo (geradas por IA).</p>
             <p>ERS: E110168 | Lic. 1941/2011</p>
         </div>
     </footer>
 
+    <!-- Botão Flutuante WhatsApp (Desktop) -->
+    <a href="https://wa.me/351928092760?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta%20na%20Dentamedi." target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp com a Dentamedi" class="hidden sm:flex fixed bottom-6 right-6 z-50 bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-3 rounded-full shadow-lg items-center gap-2 text-sm font-semibold transition-colors">
+        <i class="fa-brands fa-whatsapp text-xl"></i><span>WhatsApp</span>
+    </a>
+
     <!-- Barra Fixa Mobile (Ligar Agora + WhatsApp) -->
     <div class="sm:hidden fixed bottom-0 left-0 right-0 z-50 bg-white border-t border-slate-200 p-2.5 grid grid-cols-2 gap-2.5 shadow-lg">
-        <a href="tel:+351259348915" class="bg-sky-700 text-white font-bold text-xs py-3 rounded-lg flex items-center justify-center gap-2">
-            <i class="fa-solid fa-phone"></i> Ligar Agora
-        </a>
-        <a href="https://wa.me/351928092760?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta%20na%20Dentamedi." target="_blank" rel="noopener noreferrer" class="bg-emerald-600 text-white font-bold text-xs py-3 rounded-lg flex items-center justify-center gap-2">
-            <i class="fa-brands fa-whatsapp text-sm"></i> WhatsApp
-        </a>
+        <a href="tel:+351259348915" class="bg-sky-700 text-white font-bold text-xs py-3 rounded-lg flex items-center justify-center gap-2"><i class="fa-solid fa-phone"></i> Ligar Agora</a>
+        <a href="https://wa.me/351928092760?text=Olá!%20Gostaria%20de%20agendar%20uma%20consulta%20na%20Dentamedi." target="_blank" rel="noopener noreferrer" class="bg-emerald-600 text-white font-bold text-xs py-3 rounded-lg flex items-center justify-center gap-2"><i class="fa-brands fa-whatsapp text-sm"></i> WhatsApp</a>
     </div>
+    <!-- Modal Política de Privacidade e Proteção Legal Completa -->
+    <div id="termsModal" class="fixed inset-0 bg-slate-900/65 z-[10000] hidden items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-3xl w-full max-h-[85vh] overflow-y-auto p-6 sm:p-8 space-y-4 text-left shadow-xl">
+            <div class="flex justify-between items-center border-b pb-3 sticky top-0 bg-white">
+                <h3 class="text-base sm:text-lg font-bold text-slate-900">Política de Privacidade, Termos Legais e Aviso de Imagens</h3>
+                <button type="button" onclick="closeTerms()" aria-label="Fechar" class="text-slate-400 hover:text-slate-700 p-1"><i class="fa-solid fa-xmark text-xl"></i></button>
+            </div>
+            <div class="text-xs text-slate-600 space-y-3 leading-relaxed">
+                <p><strong>1. Identificação e Enquadramento Legal:</strong> Este website pertence à Dentamedi — Clínica Dentária, com unidades na Av. da Noruega, 314, 1.º andar (5000-508 Vila Real) e Rua Trás da Câmara, nº 1, 1.º andar, Sala M (5060-328 Sabrosa), registada na Entidade Reguladora da Saúde (<strong>ERS: E110168 | Lic. 1941/2011</strong>) e sujeita às normas da Ordem dos Médicos Dentistas (OMD).</p>
+                <p><strong>2. Aviso sobre Imagens Ilustrativas (Geradas por IA):</strong> Algumas imagens e esquemas clínicos presentes neste website (designadamente em páginas de tratamentos, implantes, alinhadores, branqueamento e urgências) foram gerados com recurso a Inteligência Artificial. Estas imagens <strong>não representam casos clínicos reais nem resultados garantidos</strong>, servindo exclusivamente para fins ilustrativos e demonstrativos. Cada resultado clínico depende da avaliação presencial individual.</p>
+                <p><strong>3. Isenção de Responsabilidade Médica:</strong> Todos os textos, perguntas frequentes, testes interativos e formulários têm caráter meramente informativo e não substituem uma consulta, diagnóstico ou plano de tratamento presencial emitido por um médico dentista inscrito na OMD. A Dentamedi não assume responsabilidade por decisões tomadas com base exclusiva em conteúdos digitais.</p>
+                <p><strong>4. Proteção de Dados Pessoais (RGPD e Lei n.º 58/2019):</strong> Os dados submetidos no formulário de marcação (nome, contacto, unidade e mensagem) são tratados de forma lícita e confidencial apenas para resposta ao pedido de agendamento e apoio ao utente, nos termos do Regulamento (UE) 2016/679 (RGPD). Não são vendidos nem partilhados com terceiros para fins comerciais, sendo conservados apenas pelo período estritamente necessário ou imposto por lei.</p>
+                <p><strong>5. Direitos do Titular e CNPD:</strong> O utente pode solicitar a qualquer momento o acesso, retificação, apagamento, limitação ou oposição ao tratamento dos seus dados através dos contactos da clínica (259 348 915 / 259 939 702), assistindo-lhe o direito de reclamar junto da Comissão Nacional de Proteção de Dados (CNPD).</p>
+                <p><strong>6. Acordo Direto ADSE, Seguros e Orçamentos:</strong> A aplicação do Acordo Direto ADSE e dos restantes seguros de saúde aceites está sempre sujeita à verificação da elegibilidade do beneficiário e às tabelas e regras em vigor à data do ato clínico. Os valores são sempre confirmados após avaliação presencial.</p>
+                <p><strong>7. Serviços de Terceiros, Propriedade Intelectual e RAL:</strong> O envio de formulários recorre à plataforma Formspree e existem ligações externas para Google Maps, WhatsApp, Facebook e Instagram, cujas políticas de privacidade são alheias à Dentamedi. Em caso de litígio de consumo, o utente pode recorrer às entidades de Resolução Alternativa de Litígios (RAL) e ao Livro de Reclamações físico ou eletrónico (<a href="https://www.livroreclamacoes.pt/Inicio/" target="_blank" rel="noopener noreferrer" class="text-sky-700 underline">livroreclamacoes.pt</a>).</p>
+            </div>
+            <div class="pt-3 border-t text-right">
+                <button type="button" onclick="closeTerms()" class="bg-slate-900 text-white px-5 py-2.5 rounded-lg text-xs font-semibold hover:bg-slate-800">Fechar</button>
+            </div>
+        </div>
+    </div>
+    <script>
+        function openTerms() { const m = document.getElementById('termsModal'); m.classList.remove('hidden'); m.classList.add('flex'); }
+        function closeTerms() { const m = document.getElementById('termsModal'); m.classList.add('hidden'); m.classList.remove('flex'); }
+    </script>
     <script>
         const heroImages = ["download.jpg", "6e8adb40-23b9-471f-91d6-dafe23703be2.png", "imagem_2026-03-28_230235171.png"];
         let heroIndex = 0;
